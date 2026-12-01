@@ -1,0 +1,15 @@
+$ python tiet_kiem_online.py
+Gửi 10.000.000đ, lãi 6%/năm, sau 1 năm: 10600000
+Gửi 10.000.000đ, lãi 6%/năm, sau 3 năm: 11910160
+Lịch sử 3 năm: [10000000, 10600000, 11236000, 11910160]
+Rút ngay trong năm đầu (0 năm): 10000000
+
+$ python kiem_tra.py
+ĐẠT      | 1 năm
+ĐẠT      | 3 năm lãi kép
+ĐẠT      | 0 năm
+ĐẠT      | lịch sử số dư
+ĐẠT      | làm tròn xuống từng năm
+Kết quả: 5/5 mục đạt
+
+Bổ sung: 300 bộ dữ liệu đối chiếu vòng lặp, lãi 0%, lịch sử 0 năm, làm tròn từng năm: ĐẠT.
